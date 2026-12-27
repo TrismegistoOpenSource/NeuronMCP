@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.0.2] - 2026-12-27
+
+### Changed
+- **Version only**: the commands are identical to 1.0.1. This release checks that Neuron updates the module by itself.
+
 ## [1.0.1] - 2026-12-27
 
 ### Fixed
