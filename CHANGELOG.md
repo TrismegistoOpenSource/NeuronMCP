@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.0.3] - 2026-12-27
+
+### Fixed
+- **Finding documents**: the agent is told that documents need no workspace or database name, so it no longer asks the person for them.
+
 ## [1.0.2] - 2026-12-27
 
 ### Changed
