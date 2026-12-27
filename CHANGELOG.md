@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.1] - 2026-12-27
+
+### Fixed
+- **Bills and invoices**: the instructions now tell the agent to search Neuron first, instead of asking for access to email or cloud drives.
+- **Reading PDFs**: the agent is told that the text of a document is already extracted, so it can summarise it right away.
+
 ## [1.0.0] - 2026-12-27
 
 ### Added
