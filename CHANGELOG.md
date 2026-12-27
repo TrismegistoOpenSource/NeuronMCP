@@ -7,3 +7,5 @@
 - **Latest documents first**: `cerca_documenti` accepts `ordine` and `discendente`, so an agent can find the latest bill.
 - **Recurring payments**: `modifica_ricorrente` changes the day, amount or account of future due dates.
 - **Corrections**: `modifica_movimento` and `modifica_documento` edit existing expenses and filed documents.
+
+[1.0.0]: https://github.com/TrismegistoOpenSource/NeuronMCP/releases/tag/mcp-formato1

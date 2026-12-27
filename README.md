@@ -8,7 +8,19 @@ One signed, versioned file: tool names, descriptions and parameters for Neuron's
 <img alt="MIT" src="https://img.shields.io/badge/license-MIT-555?style=flat-square">
 </p>
 
+<p align="center"><a href="#features">Features</a> · <a href="#under-the-hood">Under the hood</a> · <a href="#quick-start">Quick start</a> · <a href="#download">Download</a> · <a href="#license">License</a></p>
+
+<table>
+<tr>
+<td width="33%" valign="top"><h3>No reinstall</h3>New descriptions and parameters reach your agents without a new Neuron build.</td>
+<td width="33%" valign="top"><h3>Data only</h3>One JSON file, no code. Permissions are decided by the app.</td>
+<td width="33%" valign="top"><h3>Signed</h3>Installed only with a valid Ed25519 signature and a newer version.</td>
+</tr>
+</table>
+
 ## Features
+
+**59 tools** for your agent:
 
 - **Notes, tasks and projects**: read, create, edit, link.
 - **Documents**: search by words and meaning, newest first, read the extracted text, suggest classification.
@@ -21,17 +33,34 @@ One signed, versioned file: tool names, descriptions and parameters for Neuron's
 - **Signed:** Neuron installs it only if `SHA256SUMS.txt` carries a valid Ed25519 signature and the version is newer.
 - **Forward compatible:** an older Neuron skips the tools it does not know.
 
+## Quick start
+
+1. In Neuron open **AI Agents** and press **Update** next to the agent commands.
+2. Start a new chat in your agent, so it reads the new list.
+
 ## Download
 
-In Neuron: **Settings → AI Agents → Agent commands → Update**. Then start a new chat in your agent.
+[Latest release](https://github.com/TrismegistoOpenSource/NeuronMCP/releases/latest) · [All releases](https://github.com/TrismegistoOpenSource/NeuronMCP/releases). The same file works on macOS, Windows and Linux.
 
-Manual check:
+| File | Note |
+|---|---|
+| `neuron-mcp.json` | the tool catalog |
+| `SHA256SUMS.txt` | checksum of the file |
+| `SHA256SUMS.txt.sig` | Ed25519 signature |
+
+Check the file on macOS or Linux:
 
 ```bash
 shasum -a 256 neuron-mcp.json
 ```
 
-Compare the result with `SHA256SUMS.txt` in the [latest release](https://github.com/TrismegistoOpenSource/NeuronMCP/releases/latest).
+On Windows:
+
+```powershell
+Get-FileHash neuron-mcp.json
+```
+
+The result must match `SHA256SUMS.txt`.
 
 ## License
 
