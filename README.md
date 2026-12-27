@@ -35,7 +35,7 @@ One signed, versioned file: tool names, descriptions and parameters for Neuron's
 
 ## Quick start
 
-1. In Neuron open **AI Agents** and press **Update** next to the agent commands.
+1. In Neuron open **AI Agents** and press **Download** next to the agent commands (later: **Update**, **Remove**). Without them your agent has no commands.
 2. Start a new chat in your agent, so it reads the new list.
 
 ## Download
