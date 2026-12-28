@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.4] - 2026-12-28
+
+### Fixed
+- **Recurring payments**: the agent is told where to find subscriptions and instalments (`elenca_accessi` with `voci=spese`), so it no longer looks for a search command that does not exist.
+- **False confirmations**: the instructions now say that a change is done only when the command that writes has answered ok.
+
 ## [1.0.3] - 2026-12-27
 
 ### Fixed
