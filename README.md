@@ -20,9 +20,10 @@ One signed, versioned file: tool names, descriptions and parameters for Neuron's
 
 ## Features
 
-**59 tools** for your agent:
+**60 tools** for your agent:
 
 - **Notes, tasks and projects**: read, create, edit, link.
+- **Day page**: create a day, add blocks, tick items, write in its «Note» field.
 - **Documents**: search by words and meaning, newest first, read the extracted text, suggest classification.
 - **Expenses**: record and correct entries and recurring payments.
 

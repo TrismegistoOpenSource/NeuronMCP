@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.0.5] - 2026-12-31
+
+### Added
+- **Day notes**: the agent can write in the «Note» field of a day. It must read the text first, so it never overwrites something it has not seen. Needs Neuron 0.8.12.
+
 ## [1.0.4] - 2026-12-28
 
 ### Fixed
